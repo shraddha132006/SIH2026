@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# SQLite database
+*.db
+
+# Generated alert images
+alerts/
+
+# Generated/processed files
+processed/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+
+# Environment variables
+.env
